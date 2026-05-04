@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sallat — Datenschutzerklärung</title>
+  <meta name="description" content="Datenschutzerklärung für die Sallat-App (QR-Einladungen und Scannen am Eingang).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0d9488;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 1rem;
+    }
+    .wrap { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.75rem; font-weight: 700; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.875rem; margin: 0; }
+    nav.lang {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      font-size: 0.875rem;
+    }
+    nav.lang a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    nav.lang a:hover { text-decoration: underline; }
+    nav.lang span { color: var(--muted); }
+    h2 { font-size: 1.125rem; font-weight: 700; margin: 2rem 0 0.75rem; }
+    p, ul { margin: 0 0 1rem; color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Datenschutzerklärung</h1>
+      <p class="updated">Stand: 4. Mai 2026</p>
+      <nav class="lang" aria-label="Sprache">
+        <a href="index.html">English</a>
+        <span>Deutsch</span>
+        <a href="ar.html">العربية</a>
+      </nav>
+    </header>
+
+    <p>Diese Datenschutzerklärung erläutert, wie <strong>Sallat</strong> („wir“) mit Informationen umgeht, wenn Sie unsere mobile und Web-Anwendung („App“) nutzen. Die App unterstützt den Betrieb von Hochzeitssälen: Einladungen per QR-Code, Einlasskontrollen durch Aufsichtspersonal und zugehörige Überblicksfunktionen.</p>
+
+    <h2>1. Verantwortliche Stelle</h2>
+    <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Sinne dieser Erklärung ist diejenige Stelle, die Sallat für Ihre Location oder Organisation betreibt. Bei Fragen zu einem konkreten Event oder Saal wenden Sie sich bitte an den Saalinhaber oder Administrator, der Sie zur Nutzung der App eingeladen hat.</p>
+
+    <h2>2. Welche Daten wir verarbeiten</h2>
+    <p>Je nach Rolle (Besucher, Brautpaar/Gastgeber, Aufsicht, Saalinhaber, Administrator) können wir insbesondere verarbeiten:</p>
+    <ul>
+      <li><strong>Konto- und Authentifizierungsdaten</strong> — z. B. E-Mail oder Kennungen über unseren Authentifizierungsanbieter (z. B. Supabase Auth) sowie grundlegende Profilfelder, die für die Nutzung der App erforderlich sind.</li>
+      <li><strong>Event- und Einladungsdaten</strong> — Details zu Feier oder Event, Gästelisten, QR-bezogene Tokens oder Codes, die einer Einladung zugeordnet sind (auf ein Event beschränkt).</li>
+      <li><strong>Scan-/Zutrittsprotokolle</strong> — Einträge, die entstehen, wenn Aufsicht eine Einladung am Eingang prüft (z. B. erfolgreiche oder nicht erfolgreiche Prüfung, Zeitstempel), entsprechend der Implementierung in unserem Backend.</li>
+      <li><strong>Technische Daten</strong> — Gerätetyp, App-Version und Diagnoseinformationen, soweit für Sicherheit und Betrieb erforderlich.</li>
+    </ul>
+
+    <h2>3. Kamera (QR-Scan)</h2>
+    <p>Die App fordert die Berechtigung zur Nutzung der <strong>Kamera</strong>, damit Aufsicht QR-Codes am Eingang scannen kann. Kamerabilder werden auf Ihrem Gerät zur Auslesung des Codes verwendet; Rohvideostreams werden zu diesem Zweck nicht gespeichert oder übermittelt. Die weitergehend verarbeiteten Ergebnisse (z. B. Validierung eines Tokens gegen unsere Server oder eine autorisierte Offline-Kopie) richten sich nach den Abschnitten 2 und 5.</p>
+
+    <h2>4. Zwecke und Rechtsgrundlagen (Überblick)</h2>
+    <p>Wir verarbeiten Daten zur Erbringung der von Ihnen gewünschten Leistung: Verwaltung von Einladungen, Zutrittsprüfung und Überblick für den Saalinhaber. Soweit die DSGVO gilt, können Rechtsgrundlagen z. B. Vertragserfüllung, berechtigte Interessen an Sicherheit und Betrieb sowie Einwilligung sein, wenn wir sie einholen (z. B. für bestimmte Geräteberechtigungen).</p>
+
+    <h2>5. Hosting und Unterauftragsverarbeiter</h2>
+    <p>Wir nutzen <strong>Supabase</strong> (oder vergleichbare Infrastruktur) für Authentifizierung, Datenbank und zugehörige Cloud-Dienste. Daten können in Rechenzentren verarbeitet werden, entsprechend den Bedingungen und Schutzmaßnahmen von Supabase. Wir verkaufen keine personenbezogenen Daten.</p>
+
+    <h2>6. Speicherdauer</h2>
+    <p>Wir speichern Daten nur so lange, wie es für die genannten Zwecke erforderlich ist, sofern nicht gesetzliche Pflichten oder Verträge mit dem Saalinhaber eine längere Aufbewahrung erfordern. Details können je nach Einsatz variieren; wenden Sie sich für eventbezogene Regeln an den Administrator Ihrer Organisation.</p>
+
+    <h2>7. Weitergabe</h2>
+    <p>Wir geben Daten an Dienstleister weiter, soweit dies zum Betrieb der App erforderlich ist (z. B. Cloud-Hosting). Eine Offenlegung kann erfolgen, wenn dies gesetzlich vorgeschrieben ist oder zur Wahrung von Rechten und Sicherheit notwendig ist.</p>
+
+    <h2>8. Sicherheit</h2>
+    <p>Wir setzen angemessene technische und organisatorische Maßnahmen zum Schutz personenbezogener Daten ein. Eine Übertragung über das Internet ist jedoch nie völlig risikofrei.</p>
+
+    <h2>9. Ihre Rechte</h2>
+    <p>Je nach anwendbarem Recht haben Sie unter anderem Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde. Wenden Sie sich zur Ausübung an den Administrator Ihrer Organisation oder nutzen Sie die unten genannten Kontaktdaten.</p>
+
+    <h2>10. Kinder</h2>
+    <p>Die App richtet sich nicht an Kinder. Veranstalter sollten sie nicht für Einladungen an Minderjährige ohne angemessene Beteiligung von Erziehungsberechtigten einsetzen.</p>
+
+    <h2>11. Internationale Übermittlungen</h2>
+    <p>Werden Daten außerhalb Ihres Landes verarbeitet, stützen wir uns dort, wo erforderlich, auf geeignete Garantien (z. B. Standardvertragsklauseln der Anbieter).</p>
+
+    <h2>12. Änderungen</h2>
+    <p>Wir können diese Erklärung anpassen. Wesentliche Änderungen werden am Datum oben erkennbar; wo angemessen, weisen wir in der App oder über Ihren Administrator hin.</p>
+
+    <h2>13. Kontakt</h2>
+    <p>Datenschutzanfragen zu Sallat: <strong>[Ihre Datenschutz-E-Mail oder Webformular]</strong></p>
+    <p class="muted">Bitte ersetzen Sie den Platzhalter durch eine funktionierende Adresse vor der Veröffentlichung.</p>
+
+    <footer>
+      <p>Dieses Dokument ist eine Transparenz-Vorlage für GitHub Pages und ersetzt keine Rechtsberatung; lassen Sie es für Ihre Rechtsordnung und tatsächlichen Datenflüsse prüfen.</p>
+    </footer>
+  </div>
+</body>
+</html>

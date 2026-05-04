@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sallat — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the Sallat wedding hall access app (QR invitations and scanning).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0d9488;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 1rem;
+    }
+    .wrap { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.75rem; font-weight: 700; margin: 0 0 0.5rem; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.875rem; margin: 0; }
+    nav.lang {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      font-size: 0.875rem;
+    }
+    nav.lang a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    nav.lang a:hover { text-decoration: underline; }
+    nav.lang span { color: var(--muted); }
+    h2 { font-size: 1.125rem; font-weight: 700; margin: 2rem 0 0.75rem; }
+    p, ul { margin: 0 0 1rem; color: var(--text); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.35rem; }
+    .muted { color: var(--muted); font-size: 0.9rem; }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.8125rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: May 4, 2026</p>
+      <nav class="lang" aria-label="Language">
+        <span>English</span>
+        <a href="de.html">Deutsch</a>
+        <a href="ar.html">العربية</a>
+      </nav>
+    </header>
+
+    <p>This Privacy Policy describes how <strong>Sallat</strong> (“we”, “us”) handles information when you use our mobile and web application (“App”). The App supports wedding hall operations: invitations via QR codes, entrance scanning by supervisors, and related oversight features.</p>
+
+    <h2>1. Who is responsible?</h2>
+    <p>The controller responsible for processing personal data under this policy is the party operating Sallat for your venue or organisation. For questions about a specific event or hall, contact the hall owner or administrator who invited you to use the App.</p>
+
+    <h2>2. Data we process</h2>
+    <p>Depending on your role (visitor, groom/host, supervisor, hall owner, administrator), we may process:</p>
+    <ul>
+      <li><strong>Account and authentication data</strong> — for example email or identifiers provided through our authentication provider (e.g. Supabase Auth), and basic profile fields needed to use the App.</li>
+      <li><strong>Event and invitation data</strong> — party or event details, guest lists, QR-related tokens or codes tied to an invitation (scoped to an event).</li>
+      <li><strong>Scanning / admission records</strong> — records produced when a supervisor validates an invitation at the entrance (e.g. successful or unsuccessful validation, timestamps), as implemented in our backend.</li>
+      <li><strong>Technical data</strong> — device type, app version, and diagnostic information necessary for security and reliability.</li>
+    </ul>
+
+    <h2>3. Camera (QR scanning)</h2>
+    <p>The App requests permission to use your device <strong>camera</strong> so supervisors can scan QR codes at the entrance. Camera frames are used on your device to read the code; we do not intend to store or upload raw video streams for this purpose. Processed results (such as validating a token against our servers or an authorised offline snapshot) are governed by sections 2 and 5.</p>
+
+    <h2>4. Purposes and legal bases (summary)</h2>
+    <p>We process data to provide the service you asked for: managing invitations, validating entry, and hall-owner oversight. Where the GDPR applies, legal bases may include performance of a contract, legitimate interests in securing and operating the service, and consent where we ask for it (e.g. certain device permissions).</p>
+
+    <h2>5. Hosting and subprocessors</h2>
+    <p>We use <strong>Supabase</strong> (or comparable infrastructure) for authentication, database, and related cloud services. Data may be processed in data centres according to Supabase’s terms and safeguards. We do not sell your personal data.</p>
+
+    <h2>6. Retention</h2>
+    <p>We keep data only as long as needed for the purposes above, unless a longer period is required by law or contract with the hall owner. Retention details may vary by deployment; contact your organisation’s administrator for event-specific policies.</p>
+
+    <h2>7. Sharing</h2>
+    <p>We share data with service providers strictly needed to run the App (e.g. cloud hosting). We may disclose information if required by law or to protect rights and safety.</p>
+
+    <h2>8. Security</h2>
+    <p>We implement appropriate technical and organisational measures to protect personal data. No method of transmission over the Internet is completely secure.</p>
+
+    <h2>9. Your rights</h2>
+    <p>Depending on your location, you may have rights to access, rectify, delete, restrict processing, port data, object, and lodge a complaint with a supervisory authority. To exercise rights, contact the administrator of your organisation or event, or reach us using the contact details below.</p>
+
+    <h2>10. Children</h2>
+    <p>The App is not directed at children. Organisers should not use it for invitations aimed at minors without appropriate guardian involvement.</p>
+
+    <h2>11. International transfers</h2>
+    <p>If data is processed outside your country, we rely on appropriate safeguards where required (such as standard contractual clauses offered by our providers).</p>
+
+    <h2>12. Changes</h2>
+    <p>We may update this policy. We will adjust the effective date above for material changes and, where appropriate, provide notice inside the App or via your administrator.</p>
+
+    <h2>13. Contact</h2>
+    <p>For privacy requests regarding Sallat, contact: <strong>[your privacy email or web form]</strong></p>
+    <p class="muted">Replace the bracketed placeholder with a working address before publishing.</p>
+
+    <footer>
+      <p>This document is provided as a template for transparency on GitHub Pages. It does not constitute legal advice; have it reviewed by counsel for your jurisdiction and actual data flows.</p>
+    </footer>
+  </div>
+</body>
+</html>
