@@ -57,7 +57,7 @@
   <div class="wrap">
     <header>
       <h1>Datenschutzerklärung</h1>
-      <p class="updated">Stand: 4. Mai 2026</p>
+      <p class="updated">Stand: 11. Juli 2026</p>
       <nav class="lang" aria-label="Sprache">
         <a href="index.html">English</a>
         <span>Deutsch</span>
@@ -73,45 +73,54 @@
     <h2>2. Welche Daten wir verarbeiten</h2>
     <p>Je nach Rolle (Besucher, Brautpaar/Gastgeber, Aufsicht, Saalinhaber, Administrator) können wir insbesondere verarbeiten:</p>
     <ul>
-      <li><strong>Konto- und Authentifizierungsdaten</strong> — z. B. E-Mail oder Kennungen über unseren Authentifizierungsanbieter (z. B. Supabase Auth) sowie grundlegende Profilfelder, die für die Nutzung der App erforderlich sind.</li>
-      <li><strong>Event- und Einladungsdaten</strong> — Details zu Feier oder Event, Gästelisten, QR-bezogene Tokens oder Codes, die einer Einladung zugeordnet sind (auf ein Event beschränkt).</li>
-      <li><strong>Scan-/Zutrittsprotokolle</strong> — Einträge, die entstehen, wenn Aufsicht eine Einladung am Eingang prüft (z. B. erfolgreiche oder nicht erfolgreiche Prüfung, Zeitstempel), entsprechend der Implementierung in unserem Backend.</li>
-      <li><strong>Technische Daten</strong> — Gerätetyp, App-Version und Diagnoseinformationen, soweit für Sicherheit und Betrieb erforderlich.</li>
+      <li><strong>Konto- und Authentifizierungsdaten</strong> — E-Mail, Kontokennungen über unseren Authentifizierungsanbieter (Supabase Auth), Anzeigename, Rolle und weitere für die App erforderliche Profilfelder.</li>
+      <li><strong>Namen</strong> — Kontonamen, Namen des Bräutigams oder Gastgebers für Events sowie Gästenamen auf Einladungslisten.</li>
+      <li><strong>Telefonnummern</strong> — optionale Gastnummern, die Sie eingeben oder für Einladungen importieren.</li>
+      <li><strong>Kontakte (mit Ihrer Einwilligung)</strong> — wenn Sie Gäste aus Ihrem Adressbuch importieren, lesen wir ausgewählte Kontaktnamen und -nummern auf Ihrem Gerät und speichern sie als Gäste auf unseren Servern, verknüpft mit Ihrem Konto und Event.</li>
+      <li><strong>Event- und Einladungsdaten</strong> — Details zu Feier oder Event, Gästelisten, QR-bezogene Tokens oder Codes (auf ein Event beschränkt) sowie von Ihnen gespeicherte Freigabetext-Vorlagen.</li>
+      <li><strong>Scan-/Zutrittsprotokolle</strong> — Einträge bei der Einlassprüfung durch Aufsicht (z. B. erfolgreiche oder nicht erfolgreiche Prüfung, Zeitstempel).</li>
+      <li><strong>Vom Nutzer bereitgestellte Bilder</strong> — von Administratoren hochgeladene Fotos für Saal- oder Dienstleister-Einträge (Cloud-Speicher) sowie von Ihnen aus der Galerie gewählte Einladungsbilder (auf dem Gerät für die Freigabe gespeichert).</li>
+      <li><strong>Technische Daten</strong> — an unsere Server übermittelte App-Version zur Kompatibilitätsprüfung sowie begrenzte Diagnoseinformationen für Sicherheit und Betrieb.</li>
     </ul>
 
-    <h2>3. Kamera (QR-Scan)</h2>
-    <p>Die App fordert die Berechtigung zur Nutzung der <strong>Kamera</strong>, damit Aufsicht QR-Codes am Eingang scannen kann. Kamerabilder werden auf Ihrem Gerät zur Auslesung des Codes verwendet; Rohvideostreams werden zu diesem Zweck nicht gespeichert oder übermittelt. Die weitergehend verarbeiteten Ergebnisse (z. B. Validierung eines Tokens gegen unsere Server oder eine autorisierte Offline-Kopie) richten sich nach den Abschnitten 2 und 5.</p>
+    <h2>3. Geräteberechtigungen und lokale Daten</h2>
+    <p><strong>Kamera (QR-Scan).</strong> Die App fordert die Berechtigung zur Nutzung der Kamera, damit Aufsicht QR-Codes am Eingang scannen kann. Kamerabilder werden auf Ihrem Gerät zur Auslesung des Codes verwendet; Rohvideostreams werden nicht gespeichert oder übermittelt. Validierungsergebnisse werden wie in den Abschnitten 2 und 6 beschrieben verarbeitet.</p>
+    <p><strong>Kontakte.</strong> Beim Import von Gästen aus dem Adressbuch fordert die App Lesezugriff an. Es werden nur von Ihnen ausgewählte Kontakte verwendet. Deren Namen und Telefonnummern werden an unsere Server übermittelt und mit Ihrem Konto und Event verknüpft.</p>
+    <p><strong>Fotogalerie.</strong> Die App kann Zugriff auf Ihre Fotogalerie anfordern, damit Sie Bilder für Einladungen auswählen können. Gewählte Einladungsbilder werden auf Ihrem Gerät gespeichert, sofern Sie sie nicht über die System-Freigabe teilen.</p>
+    <p><strong>Lokale Speicherung.</strong> Einige Daten verbleiben nur auf Ihrem Gerät, z. B. Offline-Gästelisten für Aufsicht, Freigabetext-Entwürfe und die zuletzt eingegebene Login-E-Mail. Diese lokalen Daten werden nicht für Werbung oder geräteübergreifendes Tracking genutzt.</p>
 
-    <h2>4. Zwecke und Rechtsgrundlagen (Überblick)</h2>
+    <h2>4. Was wir nicht tun</h2>
+    <p>Wir <strong>verkaufen</strong> keine personenbezogenen Daten. Wir <strong>nutzen</strong> Ihre Daten nicht für Werbung Dritter, Retargeting oder geräteübergreifendes Tracking. Wir <strong>geben</strong> Daten nicht an Datenbroker weiter. Wir <strong>binden</strong> keine Analyse- oder Werbe-SDKs ein, die App-Daten mit Daten aus Apps oder Websites anderer Unternehmen verknüpfen.</p>
+
+    <h2>5. Zwecke und Rechtsgrundlagen (Überblick)</h2>
     <p>Wir verarbeiten Daten zur Erbringung der von Ihnen gewünschten Leistung: Verwaltung von Einladungen, Zutrittsprüfung und Überblick für den Saalinhaber. Soweit die DSGVO gilt, können Rechtsgrundlagen z. B. Vertragserfüllung, berechtigte Interessen an Sicherheit und Betrieb sowie Einwilligung sein, wenn wir sie einholen (z. B. für bestimmte Geräteberechtigungen).</p>
 
-    <h2>5. Hosting und Unterauftragsverarbeiter</h2>
-    <p>Wir nutzen <strong>Supabase</strong> (oder vergleichbare Infrastruktur) für Authentifizierung, Datenbank und zugehörige Cloud-Dienste. Daten können in Rechenzentren verarbeitet werden, entsprechend den Bedingungen und Schutzmaßnahmen von Supabase. Wir verkaufen keine personenbezogenen Daten.</p>
+    <h2>6. Hosting und Unterauftragsverarbeiter</h2>
+    <p>Wir nutzen <strong>Supabase</strong> für Authentifizierung, Datenbank, Dateispeicher und zugehörige Cloud-Dienste. Daten können in Rechenzentren verarbeitet werden, entsprechend der <a href="https://supabase.com/privacy">Datenschutzerklärung von Supabase</a> und deren Schutzmaßnahmen. Supabase ist unser Infrastrukturanbieter; wir bleiben für die Nutzung Ihrer Daten in der App verantwortlich.</p>
 
-    <h2>6. Speicherdauer</h2>
+    <h2>7. Speicherdauer</h2>
     <p>Wir speichern Daten nur so lange, wie es für die genannten Zwecke erforderlich ist, sofern nicht gesetzliche Pflichten oder Verträge mit dem Saalinhaber eine längere Aufbewahrung erfordern. Details können je nach Einsatz variieren; wenden Sie sich für eventbezogene Regeln an den Administrator Ihrer Organisation.</p>
 
-    <h2>7. Weitergabe</h2>
+    <h2>8. Weitergabe</h2>
     <p>Wir geben Daten an Dienstleister weiter, soweit dies zum Betrieb der App erforderlich ist (z. B. Cloud-Hosting). Eine Offenlegung kann erfolgen, wenn dies gesetzlich vorgeschrieben ist oder zur Wahrung von Rechten und Sicherheit notwendig ist.</p>
 
-    <h2>8. Sicherheit</h2>
+    <h2>9. Sicherheit</h2>
     <p>Wir setzen angemessene technische und organisatorische Maßnahmen zum Schutz personenbezogener Daten ein. Eine Übertragung über das Internet ist jedoch nie völlig risikofrei.</p>
 
-    <h2>9. Ihre Rechte</h2>
+    <h2>10. Ihre Rechte</h2>
     <p>Je nach anwendbarem Recht haben Sie unter anderem Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde. Wenden Sie sich zur Ausübung an den Administrator Ihrer Organisation oder nutzen Sie die unten genannten Kontaktdaten.</p>
 
-    <h2>10. Kinder</h2>
+    <h2>11. Kinder</h2>
     <p>Die App richtet sich nicht an Kinder. Veranstalter sollten sie nicht für Einladungen an Minderjährige ohne angemessene Beteiligung von Erziehungsberechtigten einsetzen.</p>
 
-    <h2>11. Internationale Übermittlungen</h2>
+    <h2>12. Internationale Übermittlungen</h2>
     <p>Werden Daten außerhalb Ihres Landes verarbeitet, stützen wir uns dort, wo erforderlich, auf geeignete Garantien (z. B. Standardvertragsklauseln der Anbieter).</p>
 
-    <h2>12. Änderungen</h2>
+    <h2>13. Änderungen</h2>
     <p>Wir können diese Erklärung anpassen. Wesentliche Änderungen werden am Datum oben erkennbar; wo angemessen, weisen wir in der App oder über Ihren Administrator hin.</p>
 
-    <h2>13. Kontakt</h2>
-    <p>Datenschutzanfragen zu Sallat: <strong>[Ihre Datenschutz-E-Mail oder Webformular]</strong></p>
-    <p class="muted">Bitte ersetzen Sie den Platzhalter durch eine funktionierende Adresse vor der Veröffentlichung.</p>
+    <h2>14. Kontakt</h2>
+    <p>Datenschutzanfragen zu Sallat: <strong><a href="https://wa.me/963968571668">+963 968 571 668</a></strong> (WhatsApp)</p>
 
     <footer>
       <p>Dieses Dokument ist eine Transparenz-Vorlage für GitHub Pages und ersetzt keine Rechtsberatung; lassen Sie es für Ihre Rechtsordnung und tatsächlichen Datenflüsse prüfen.</p>
